@@ -62,6 +62,91 @@
     transform: translateX(100%);
   }
 }
+
+/* COUPLE PHOTO BACKGROUND */
+#invitation {
+  position: relative;
+  isolation: isolate;
+  background:
+    linear-gradient(
+      rgba(255,247,232,0.82),
+      rgba(255,247,232,0.82)
+    ),
+    url("couple-2.webp") center/cover fixed;
+}
+
+/* HIGHLIGHTED TEXT */
+#invitation h1,
+#invitation h2,
+#invitation h3 {
+  color: #641b29;
+  text-shadow: 1px 1px 3px #d7b56d;
+}
+
+#invitation p {
+  background: rgba(255,247,232,0.8);
+  color: #3b1c18;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* GOLDEN NAME ANIMATION */
+#invitation .names {
+  animation: goldGlow 2s infinite alternate;
+}
+
+@keyframes goldGlow {
+  from { text-shadow: 0 0 3px #d7b56d; }
+  to { text-shadow: 0 0 18px #d7b56d; }
+}
+  
+
+.rituals {
+  text-align: center;
+  padding: 55px 18px;
+  background: rgba(255,247,232,0.9);
+}
+
+.rituals h2 {
+  color: #761d2b;
+  margin-bottom: 30px;
+}
+
+.ritual-card {
+  max-width: 550px;
+  margin: 22px auto;
+  padding: 25px;
+  border: 2px solid #d7b56d;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.72);
+  animation: ritualAppear 1.2s ease both;
+}
+
+.ritual-icon {
+  font-size: 48px;
+  animation: ritualFloat 2s ease-in-out infinite alternate;
+}
+
+.ritual-card h3 {
+  color: #761d2b;
+}
+
+@keyframes ritualFloat {
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}
+
+@keyframes ritualAppear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 </style>
 </head>
 <body>
@@ -142,6 +227,35 @@
  <p>With love and blessings,<br>we invite you to celebrate our union.</p>
  <h2>শুভ বিবাহ ❤️</h2><p class="small">Tanushree Roy & Suvodip Sarkar</p>
 </footer>
+
+<section class="rituals">
+  <h2>Our Bengali Wedding Traditions</h2>
+
+  <div class="ritual-card">
+    <div class="ritual-icon">🌺</div>
+    <h3>সাত পাক – Saat Paak</h3>
+    <p>The bride circles the groom as part of the sacred wedding ceremony.</p>
+  </div>
+
+  <div class="ritual-card">
+    <div class="ritual-icon">🌸</div>
+    <h3>শুভ দৃষ্টি – Shubho Drishti</h3>
+    <p>The beautiful first ceremonial exchange of glances between the couple.</p>
+  </div>
+
+  <div class="ritual-card">
+    <div class="ritual-icon">💐</div>
+    <h3>মালা বদল – Mala Bodol</h3>
+    <p>The bride and groom exchange flower garlands.</p>
+  </div>
+
+  <div class="ritual-card">
+    <div class="ritual-icon">❤️</div>
+    <h3>সিঁদুর দান – Sindoor Daan</h3>
+    <p>A sacred moment in the Bengali wedding ceremony.</p>
+  </div>
+</section>
+
 </main>
 <button class="music" id="music" aria-label="Toggle music">♫</button>
 <audio id="audio" src="music.mp3" loop preload="none"></audio>
