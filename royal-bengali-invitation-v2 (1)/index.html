@@ -207,13 +207,7 @@
  <a class="mapbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Regent+Park+Maidan+Malda+West+Bengal">View on Google Maps ↗</a>
  <p class="small">Both wedding and reception will be held at this venue.</p>
 </section>
-<section class="section">
- <div class="kicker">A little keepsake for you</div><h2>Scan to Open Invitation</h2>
- <p>Share this invitation with your loved ones.</p>
- <div class="qrwrap"><img id="qr" alt="QR code for this wedding invitation" src=""></div>
- <p class="small" id="qrnote">QR code will point to this published invitation URL.</p>
- <div class="actions"><button id="share">Share Invitation</button><button id="copy">Copy Invitation Link</button></div>
-</section>
+
 <footer class="footer">
  <div class="ornament">✧ ❀ ✧</div><h2>আপনার উপস্থিতি ও আশীর্বাদ একান্তভাবে কাম্য।</h2>
  <p>With love and blessings,<br>we invite you to celebrate our union.</p>
@@ -401,6 +395,13 @@
 
 
 
+<section class="section">
+ <div class="kicker">A little keepsake for you</div><h2>Scan to Open Invitation</h2>
+ <p>Share this invitation with your loved ones.</p>
+ <div class="qrwrap"><img id="qr" alt="QR code for this wedding invitation" src=""></div>
+ <p class="small" id="qrnote">QR code will point to this published invitation URL.</p>
+ <div class="actions"><button id="share">Share Invitation</button><button id="copy">Copy Invitation Link</button></div>
+</section>
 </main>
 <button class="music" id="music" aria-label="Toggle music">♫</button>
 <audio id="audio" src="music.mp3" loop preload="none"></audio>
@@ -415,5 +416,11 @@ document.getElementById('qrnote').textContent=location.protocol==='file:'?'After
 document.getElementById('share').onclick=async()=>{if(navigator.share){try{await navigator.share({title:'Tanushree & Suvodip Wedding Invitation',text:'You are invited to celebrate with us!',url})}catch(e){}}else{navigator.clipboard?.writeText(url);alert('Invitation link copied.')}};
 document.getElementById('copy').onclick=()=>{navigator.clipboard?.writeText(url).then(()=>alert('Invitation link copied!')).catch(()=>alert(url))};
 let playing=false;document.getElementById('music').onclick=()=>{playing=!playing;const a=document.getElementById('audio');if(playing){a.play().catch(()=>{alert('Add your licensed Bengali wedding instrumental as music.mp3 in the website folder, then reload.');playing=false})}else a.pause()};
+document.getElementById('enter').addEventListener('click', function() {
+    const audio = document.getElementById('audio');
+    audio.volume = 0.65;
+    audio.loop = true;
+    audio.play().catch(error => console.log(error));
+});
 </script>
 </body></html>
