@@ -8,10 +8,74 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap');
 :root{--wine:#4b101b;--red:#761d2b;--gold:#d7b56d;--cream:#fff7e8;--ink:#3b1c18}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#2c0b12;color:var(--cream);font-family:'Cormorant Garamond',serif}button,a{font:inherit}.cover{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px;background:linear-gradient(#21070bcc,#310a12bb),url('https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1800&q=85') center/cover;position:relative;overflow:hidden}.cover:before,.cover:after{content:"";position:absolute;inset:14px;border:1px solid #d7b56d99;pointer-events:none}.cover:after{inset:22px;border-color:#d7b56d55}.cover-inner{max-width:650px;position:relative;z-index:1}.eyebrow{letter-spacing:.32em;text-transform:uppercase;color:#f0d99d;font-size:12px}.monogram{font-size:clamp(60px,14vw,110px);color:#e8c77c;line-height:1;margin:22px 0;text-shadow:0 4px 25px #000}.names{font-size:clamp(32px,7vw,56px);font-weight:500;line-height:1.05}.amp{color:var(--gold);font-style:italic}.bengali{font-family:'Noto Serif Bengali',serif}.goldline{width:110px;height:1px;background:var(--gold);margin:24px auto}.enter{border:1px solid var(--gold);background:linear-gradient(135deg,#8d2732,#4b101b);color:#ffe9b5;padding:14px 30px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;margin-top:22px;box-shadow:0 8px 30px #0005}.hint{font-size:14px;color:#ead6ae;margin-top:12px}.petal{position:fixed;top:-20px;width:9px;height:14px;border-radius:90% 0 90% 0;background:#c83c50;opacity:.7;z-index:5;pointer-events:none;animation:fall linear infinite}@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}main{display:none;background:var(--cream);color:var(--ink)}main.show{display:block}.section{padding:76px 22px;text-align:center;position:relative}.section.dark{background:linear-gradient(135deg,#4b101b,#751f2b);color:var(--cream)}.section h2{font-weight:500;font-size:clamp(32px,6vw,48px);margin:8px 0 18px;color:var(--gold)}.section p{font-size:20px;line-height:1.5;margin:8px auto;max-width:680px}.kicker{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#a27c3e}.dark .kicker{color:#e7cc8d}.ornament{color:#bd9650;font-size:25px;margin:16px}.families,.events,.rituals{display:grid;gap:18px;max-width:900px;margin:32px auto 0;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.panel{padding:25px 20px;border:1px solid #c6a45e;background:#fffaf0;box-shadow:0 12px 32px #4b101b12}.panel h3{font-size:26px;color:#781f2b;margin:0 0 12px;font-weight:600}.panel p{font-family:'Noto Serif Bengali',serif;font-size:17px}.couple-photo{width:min(86%,520px);aspect-ratio:4/5;object-fit:cover;border:8px solid #fff8e8;outline:1px solid #c6a45e;box-shadow:0 18px 50px #1b070b66;margin:22px auto}.couple-names{font-size:clamp(35px,7vw,58px);line-height:1.05}.event-date{font-size:29px;color:#7b202c}.event-time{font-size:19px}.rituals .panel{background:#fff}.rituals h3{font-family:'Noto Serif Bengali',serif}.rituals p{font-size:17px}.mapbtn{display:inline-block;text-decoration:none;background:#d7b56d;color:#401019;padding:12px 22px;margin-top:18px;letter-spacing:.08em}.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px}.timebox{min-width:75px;padding:13px 8px;border:1px solid #d7b56d;background:#ffffff12}.timebox strong{display:block;font-size:30px;color:#f0d28c}.timebox span{font-size:12px;letter-spacing:.12em;text-transform:uppercase}.qrwrap{display:inline-block;padding:14px;background:white;border:5px double #bd9650;margin:20px}.qrwrap img{display:block;width:190px;height:190px}.footer{background:#26080e;color:#e9d4a5;padding:48px 20px;text-align:center}.footer h2{font-family:'Noto Serif Bengali',serif;font-size:34px;color:#e4c276}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px}.actions button{border:1px solid #d7b56d;background:transparent;color:inherit;padding:11px 18px;cursor:pointer}.music{position:fixed;right:16px;bottom:16px;z-index:8;border-radius:50%;width:48px;height:48px;background:#4b101b;color:#f6d68f;border:1px solid #d7b56d;font-size:20px;cursor:pointer;box-shadow:0 5px 20px #0005}.small{font-size:14px!important;opacity:.8}
+.palace-doors {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  pointer-events: none;
+}
+
+.palace-door {
+  width: 50%;
+  height: 100%;
+  position: relative;
+  background:
+    radial-gradient(ellipse, #852b32, #350711 75%);
+  border: 5px double #d8b568;
+  display: grid;
+  place-items: center;
+  box-shadow: inset 0 0 35px #120208;
+}
+
+.door-design {
+  color: #e8c77e;
+  font-family: 'Noto Serif Bengali', serif;
+  font-size: clamp(35px, 7vw, 75px);
+  border: 2px solid #d8b568;
+  border-radius: 50%;
+  padding: 25px;
+}
+
+.door-border {
+  position: absolute;
+  inset: 15px;
+  border: 1px solid #d8b568;
+}
+
+.palace-door.left {
+  animation: palaceLeft 2.5s ease-in-out 1s forwards;
+}
+
+.palace-door.right {
+  animation: palaceRight 2.5s ease-in-out 1s forwards;
+}
+
+@keyframes palaceLeft {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes palaceRight {
+  to {
+    transform: translateX(100%);
+  }
+}
 </style>
 </head>
 <body>
 <section class="cover" id="cover">
+ <div class="palace-doors" aria-hidden="true">
+  <div class="palace-door left">
+    <div class="door-design">ॐ</div>
+    <div class="door-border"></div>
+  </div>
+  <div class="palace-door right">
+    <div class="door-design">শুভ</div>
+    <div class="door-border"></div>
+  </div>
+</div>
  <div class="cover-inner">
   <div class="eyebrow">A Royal Bengali Wedding Invitation</div>
   <div class="monogram">T <span class="amp">&</span> S</div>
