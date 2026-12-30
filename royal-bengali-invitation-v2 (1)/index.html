@@ -71,7 +71,7 @@
 </footer>
 </main>
 <button class="music" id="music" aria-label="Toggle music">♫</button>
-<audio id="audio" loop preload="none"></audio>
+<audio id="audio" src="music.mp3" loop preload="none"></audio>
 <script>
 const cover=document.getElementById('cover'), main=document.getElementById('invitation');
 document.getElementById('enter').addEventListener('click',()=>{cover.style.display='none';main.classList.add('show');window.scrollTo(0,0);});
