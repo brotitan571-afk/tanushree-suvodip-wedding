@@ -258,73 +258,155 @@
 
 
 
-<section class="save-date" id="save-date">
 
-  <div class="save-date-inner">
+<section class="royal-date">
+<style>
+.royal-date {
+  background: radial-gradient(circle at top,#64202b,#210609 75%);
+  color:#f8e8c4;
+  padding:65px 18px;
+  text-align:center;
+  font-family:Georgia,serif;
+  position:relative;
+  overflow:hidden;
+  border:2px solid #c9a45b;
+}
+.royal-date-inner {
+  max-width:520px;
+  margin:auto;
+  position:relative;
+  z-index:1;
+}
+.royal-date .eyebrow {
+  letter-spacing:6px;
+  color:#e2c47e;
+  font-size:12px;
+}
+.royal-date h2 {
+  color:#e8ca83;
+  font-size:36px;
+  margin:15px 0 8px;
+}
+.royal-date .ornament {
+  color:#e4c47a;
+  font-size:25px;
+  margin:20px;
+}
+.royal-calendar {
+  border:1px solid #c9a45b;
+  border-radius:20px;
+  padding:20px 12px;
+  background:rgba(20,0,5,.48);
+  box-shadow:0 0 25px rgba(224,184,100,.15);
+}
+.royal-calendar h3 {
+  letter-spacing:5px;
+  color:#e8ca83;
+  font-weight:normal;
+}
+.royal-grid {
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:9px 3px;
+  margin-top:20px;
+}
+.royal-grid span {
+  padding:9px 0;
+  font-size:14px;
+}
+.royal-grid .day {
+  color:#d9b66e;
+  font-size:11px;
+}
+.royal-grid .wedding-day {
+  background:linear-gradient(135deg,#f6df9a,#bd9142);
+  color:#38120d;
+  border-radius:50%;
+  font-weight:bold;
+  box-shadow:0 0 15px #e5c477;
+  animation:goldPulse 2s infinite;
+}
+@keyframes goldPulse {
+  50% {box-shadow:0 0 23px #f3d58d;}
+}
+.royal-date .event-date {
+  font-size:19px;
+  letter-spacing:2px;
+  margin-top:28px;
+  color:#f2d99a;
+}
+.royal-date .event-info {
+  line-height:1.9;
+  font-size:15px;
+}
+.royal-date .calendar-button {
+  display:inline-block;
+  margin-top:25px;
+  padding:14px 23px;
+  border:1px solid #d8b66b;
+  border-radius:40px;
+  color:#f6dfad;
+  text-decoration:none;
+  letter-spacing:2px;
+  background:#42121b;
+  transition:.3s;
+}
+.royal-date .calendar-button:hover {
+  background:#b48b48;
+  color:#24070b;
+}
+.royal-date .gold-message {
+  font-size:26px;
+  font-style:italic;
+  color:#e9ca85;
+  margin-top:35px;
+}
+</style>
 
-    <div class="save-eyebrow">A CELEBRATION OF LOVE</div>
-
-    <h2 class="save-title">Save the Date</h2>
-
-    <div class="save-divider">✦ ❦ ✦</div>
-
-    <div class="calendar-heading">MARCH 2027</div>
-
-    <div class="luxury-calendar">
-
-      <div class="calendar-days">
-        <span>S</span><span>M</span><span>T</span>
-        <span>W</span><span>T</span><span>F</span><span>S</span>
-      </div>
-
-      <div class="calendar-numbers">
-        <span></span>
-        <span>1</span><span>2</span><span>3</span>
-        <span>4</span><span>5</span><span>6</span>
-        <span>7</span><span>8</span><span>9</span>
-        <span>10</span><span>11</span><span>12</span>
-        <span>13</span><span class="wedding-day">14</span>
-        <span>15</span><span>16</span><span>17</span>
-        <span>18</span><span>19</span><span>20</span>
-        <span>21</span><span>22</span><span>23</span>
-        <span>24</span><span>25</span><span>26</span>
-        <span>27</span><span>28</span><span>29</span>
-        <span>30</span><span>31</span>
-      </div>
-
+<div class="royal-date-inner">
+  <div class="eyebrow">A ROYAL BENGALI CELEBRATION</div>
+  <div class="ornament">✦ ❀ ✦</div>
+  <h2>Save the Date</h2>
+  <div class="royal-calendar">
+    <h3>MARCH 2027</h3>
+    <div class="royal-grid">
+      <span class="day">MON</span>
+      <span class="day">TUE</span>
+      <span class="day">WED</span>
+      <span class="day">THU</span>
+      <span class="day">FRI</span>
+      <span class="day">SAT</span>
+      <span class="day">SUN</span>
+      <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+      <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
+      <span class="wedding-day">14</span>
+      <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
+      <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+      <span>29</span><span>30</span><span>31</span>
     </div>
-
-    <p class="wedding-date-text">
-      SUNDAY, 14 MARCH 2027
-    </p>
-
-    <p class="wedding-time-text">
-      8:00 PM onwards
-    </p>
-
-    <h3 class="wedding-blessing">
-      Two hearts, one beautiful journey.
-    </h3>
-
-    <p class="wedding-couple">
-      Tanushree Roy &amp; Suvodip Sarkar
-    </p>
-
-    <p class="wedding-venue">
-      Regent Park Maidan<br>
-      Malda, West Bengal
-    </p>
-
-    <a class="calendar-btn"
-       href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tanushree%20%26%20Suvodip%20Wedding&dates=20270314T200000%2F20270314T210000&ctz=Asia%2FKolkata&details=You%20are%20invited%20to%20celebrate%20the%20wedding%20of%20Tanushree%20Roy%20and%20Suvodip%20Sarkar.&location=Regent%20Park%20Maidan%2C%20Malda%2C%20West%20Bengal"
-       target="_blank"
-       rel="noopener">
-       ♡ ADD TO CALENDAR ♡
-    </a>
-
   </div>
 
+  <div class="event-date">SUNDAY, 14 MARCH 2027</div>
+  <div class="event-info">
+    ✦ 8:00 PM onwards ✦<br>
+    <strong>Tanushree Roy &amp; Suvodip Sarkar</strong><br>
+    Regent Park Maidan<br>
+    Malda, West Bengal
+  </div>
+
+  <div class="gold-message">
+    Two hearts, one beautiful journey.
+  </div>
+
+  <a class="calendar-button"
+  download="Tanushree-Suvodip-Wedding.ics"
+  href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0AVERSION%3A2.0%0ABEGIN%3AVEVENT%0AUID%3Atanushree-suvodip-20270314%40wedding%0ADTSTART%3A20270314T200000%0ADTEND%3A20270314T230000%0ASUMMARY%3ATanushree%20%26%20Suvodip%20Wedding%0ALOCATION%3ARegent%20Park%20Maidan%2C%20Malda%2C%20West%20Bengal%0AEND%3AVEVENT%0AEND%3AVCALENDAR">
+    ♡ ADD TO CALENDAR ♡
+  </a>
+</div>
 </section>
+
+
 
 
 </main>
